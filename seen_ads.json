@@ -115,6 +115,14 @@
    "sent": [],
    "status": "rejected"
   },
+  "3589366974": {
+   "price": 60,
+   "sent": [
+    "ntfy",
+    "email"
+   ],
+   "status": "match"
+  },
   "3589471978": {
    "price": 35,
    "sent": [],
@@ -168,6 +176,11 @@
   },
   "3591835624": {
    "price": 60,
+   "sent": [],
+   "status": "rejected"
+  },
+  "3591864735": {
+   "price": 45,
    "sent": [],
    "status": "rejected"
   }

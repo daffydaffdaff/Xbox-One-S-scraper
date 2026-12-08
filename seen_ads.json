@@ -240,7 +240,7 @@
    "status": "rejected"
   },
   "3593108798": {
-   "price": 25,
+   "price": 20,
    "sent": [],
    "status": "rejected"
   },
@@ -263,6 +263,14 @@
    "price": 10,
    "sent": [],
    "status": "rejected"
+  },
+  "3594079323": {
+   "price": 50,
+   "sent": [
+    "ntfy",
+    "email"
+   ],
+   "status": "match"
   }
  },
  "blocked_until": null

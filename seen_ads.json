@@ -558,7 +558,15 @@
    "price": 33,
    "sent": [],
    "status": "rejected"
+  },
+  "3602605084": {
+   "price": 60,
+   "sent": [
+    "ntfy",
+    "email"
+   ],
+   "status": "match"
   }
  },
- "blocked_until": "2026-12-18T18:51:01+00:00"
+ "blocked_until": null
 }
